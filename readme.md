@@ -75,6 +75,7 @@
 - [Ito AI](https://github.com/heyito/ito) - AI voice dictation for Mac. (FOSS)
 - [OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper) - Dictation app for macOS. (FOSS)
 - [Screenpipe](https://screenpipe.com) - Local screen and audio recording with Whisper transcription. (Source-available)
+- [Sekans](https://sekansmedia.com) - Windows video editor for long recordings that uses Whisper to write editable captions and to cut silences and filler words. (Freemium)
 
 ## Web apps
 
